@@ -18,12 +18,12 @@
 <tr>
 
 <td align="center" width="110">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
   <br>Python
 </td>
 
 <td align="center" width="110">
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="48" height="48" alt="SQL / MySQL" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="Mysql" />
   <br>SQL/MySQL
 </td>
 
@@ -66,7 +66,7 @@
 </td>
 
 <td align="center" width="110">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="48" height="48" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
   <br>DOCKER
 </td>
 
